@@ -9,9 +9,10 @@
     <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
   </a>
   <a href="https://github.com/hamzaultimate?tab=repositories">
-    <img alt="Repos" src="https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white">
+    <img alt="Followers" src="https://img.shields.io/github/followers/hamzaultimate?style=for-the-badge&logo=github&logoColor=white&label=Followers&color=181717">
   </a>
   <img alt="Location" src="https://img.shields.io/badge/Islamabad-Pakistan-2DD4BF?style=for-the-badge&logo=googlemaps&logoColor=white">
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=hamzaultimate&style=for-the-badge&color=512BD4&label=Profile+views">
 </p>
 
 ---
@@ -32,8 +33,8 @@
   <img alt="C#" src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white">
   <img alt=".NET" src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white">
   <img alt="ASP.NET Core" src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white">
-  <img alt="EF Core" src="https://img.shields.io/badge/EF%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white">
-  <img alt="Azure" src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white">
+  <img alt="EF Core" src="https://img.shields.io/badge/EF%20Core-512BD4?style=flat-square&logo=nuget&logoColor=white">
+  <img alt="Azure" src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=icloud&logoColor=white">
   <img alt="SQL Server" src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white">
 </p>
 <p>
@@ -47,17 +48,31 @@
 
 ### 📌 Featured project
 
-<a href="https://github.com/hamzaultimate/living-cv">
-  <img alt="living-cv" src="https://github-readme-stats.vercel.app/api/pin/?username=hamzaultimate&repo=living-cv&theme=tokyonight&hide_border=true">
-</a>
+#### [living-cv](https://github.com/hamzaultimate/living-cv) — portfolio & living-CV template
 
-**[living-cv](https://github.com/hamzaultimate/living-cv)** — a database-backed **portfolio & living-CV template** built with ASP.NET Core Razor Pages, EF Core, and QuestPDF. Personalise it entirely through config + JSON seed data — no code changes. **Contributions welcome!**
+<p>
+  <a href="https://github.com/hamzaultimate/living-cv"><img alt="Stars" src="https://img.shields.io/github/stars/hamzaultimate/living-cv?style=flat-square&color=FFD166"></a>
+  <a href="https://github.com/hamzaultimate/living-cv/blob/develop/LICENSE"><img alt="License" src="https://img.shields.io/github/license/hamzaultimate/living-cv?style=flat-square&color=blue"></a>
+  <img alt="Top language" src="https://img.shields.io/github/languages/top/hamzaultimate/living-cv?style=flat-square&color=239120">
+  <a href="https://github.com/hamzaultimate/living-cv/issues"><img alt="Issues" src="https://img.shields.io/github/issues/hamzaultimate/living-cv?style=flat-square"></a>
+</p>
+
+A database-backed **portfolio & living CV** built with ASP.NET Core Razor Pages, EF Core, and
+QuestPDF — content lives in the database, identity lives in config, so you can make it your own
+without touching the code. **Contributions welcome!** ⭐
 
 ### 📊 GitHub stats
 
 <p align="center">
-  <img alt="stats" src="https://github-readme-stats.vercel.app/api?username=hamzaultimate&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="165">
-  <img alt="top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hamzaultimate&layout=compact&theme=tokyonight&hide_border=true" height="165">
+  <img alt="Profile details" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hamzaultimate&theme=tokyonight">
+</p>
+<p align="center">
+  <img alt="Repos per language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=hamzaultimate&theme=tokyonight" height="200">
+  <img alt="Most commit language" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=hamzaultimate&theme=tokyonight" height="200">
+</p>
+<p align="center">
+  <img alt="Stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=hamzaultimate&theme=tokyonight" height="200">
+  <img alt="Productive time" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=hamzaultimate&theme=tokyonight&utcOffset=5" height="200">
 </p>
 
 ### 🤝 Connect
